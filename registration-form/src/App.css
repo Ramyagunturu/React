@@ -1,0 +1,26 @@
+.container {
+  width: 300px;
+  margin: 30px auto;
+  font-family:Arial, Helvetica, sans-serif;
+}
+
+.row {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 10px;
+}
+
+.gender {
+  display: flex;
+  gap: 20px;
+}
+
+button {
+  margin-top: 10px;
+}
+
+.details-box {
+  background: #f5f5f5;
+  padding: 20px;
+  margin-bottom: 25px;
+}

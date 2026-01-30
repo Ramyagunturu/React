@@ -1,0 +1,108 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: rgb(215, 207, 207);
+}
+
+.app {
+  width: 700px;
+  margin: 60px auto;
+  text-align: center;
+}
+
+h1 {
+  color: rgb(32, 22, 22);
+  margin-bottom: 50px;
+  font-size: 40px;
+}
+
+.controls {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 40px;
+  align-items: center;
+}
+
+.input-wrapper {
+  position: relative;
+  flex: 1;
+  margin-bottom: 20px;
+}
+
+.input-wrapper input {
+  width: 80%;
+  padding: 5px 20px;
+  font-size: 30px;
+  border: none;
+  outline: none;
+}
+
+.add-btn {
+  position: absolute;
+  right: 45px;
+  top: 50%;
+  transform: translateY(-50%);
+  background: red;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  width: 30px;
+  height: 30px;
+  font-size: 25px;
+}
+
+.controls select {
+  padding: 10px;
+  padding-right: 20px;
+  font-size: 15px;
+  width: 25%;
+  border: none;
+  margin-bottom: 20px;
+}
+
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.task {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: white;
+  padding-left: 15px;
+}
+
+.task span {
+  font-size: 16px;
+  color: black;
+}
+
+.task span.done {
+  text-decoration: line-through;
+  color: gray;
+}
+
+.actions {
+  display: flex;
+}
+
+.complete {
+  background: #2ecc71;
+  border: none;
+  color: white;
+  padding: 14px 16px;
+  font-size: 15px;
+}
+
+.actions button {
+  font-size: 20px;
+}
+.delete {
+  background: #ff7043;
+  border: none;
+  color: white;
+  padding: 14px 16px;
+  font-size: 15px;
+}

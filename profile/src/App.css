@@ -1,0 +1,95 @@
+.page {
+  min-height: 100vh;
+  background: #f1f5f9;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.main {
+  flex: 1;
+  padding: 32px;
+}
+
+.main h2 {
+  color: #334155; 
+  font-size: 25px;
+  text-align: left;
+}
+
+.content {
+  display: flex;
+  gap: 24px;
+  padding: 20px;
+}
+
+.profile {
+  width: 400px;
+  font-size: 30px;
+  text-align: center;
+}
+
+.location {
+  font-size: 18px;
+  color: #010a17;
+}
+
+.about {
+  margin-top: 16px;
+  font-size: 18px;
+  color: #010a17;
+}
+
+.profile input[type="file"] {
+  margin-top: 10px;
+  padding: 6px;
+}
+
+.profile button {
+  margin-top: 10px;
+  padding: 8px 16px;
+  background: #3b82f6;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 16px;
+}
+
+.profile ul {
+  list-style: none;
+  padding-left: 0;
+  margin-top: 10px;
+}
+
+.profile ul li {
+  background: #e2e8f0;
+  padding: 8px;
+  margin-bottom: 6px;
+  border-radius: 6px;
+  font-size: 15px;
+  color: #010a17;
+}
+
+.details {
+  flex: 1;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+  padding: 24px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 30px;
+}
+
+.info strong {
+  font-size: 20px;
+}
+
+.info span {
+  display: block;
+  font-size: 15px;
+  color: #010a17;
+  padding-top: 10px;
+}
